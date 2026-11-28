@@ -68,10 +68,6 @@
 ## Atividade no GitHub
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuizFelipe-Freitas&bg_color=00000000&color=8B949E&line=8A2BE2&point=6A1B9A&area=true&area_color=8A2BE2&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias" alt="Gráfico de contribuições" width="100%">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuizFelipe-Freitas/LuizFelipe-Freitas/output/snake-dark.svg">
     <img src="https://raw.githubusercontent.com/LuizFelipe-Freitas/LuizFelipe-Freitas/output/snake.svg" alt="Cobrinha comendo as contribuições">
